@@ -1,0 +1,1 @@
+{"name":"accessmap","type":"module","private":true,"scripts":{"build":"node etl.mjs","test":"node --test geo.test.mjs","start":"node server.mjs"},"engines":{"node":">=22.13"}}
